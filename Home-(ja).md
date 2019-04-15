@@ -1,5 +1,5 @@
 
-+ [Home](Home) | [Home (ja)](Home-(ja))
++ [English](Home) | [日本語](Home-(ja))
 
 ***
 
