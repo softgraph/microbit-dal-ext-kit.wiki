@@ -1,7 +1,7 @@
 
-+ [English](Home) | [日本語](Home-(ja))
++ [English](Home) | [日本語](ホーム)
 
-***
+---
 
 # microbit-dal-ext-kit
 
@@ -67,27 +67,9 @@ Module         | URL
 -------------- | ---
 `microbit-dal-ext-kit-example` | https://github.com/softgraph/microbit-dal-ext-kit-example
 
-## Dependencies
+## Required Modules
 
 Module         | URL | Version
 -------------- | --- | -------
 `microbit`     | https://github.com/lancaster-university/microbit     | v2.1.1
 `microbit-dal` | https://github.com/lancaster-university/microbit-dal | v2.1.1
-
-## External Resources
-
-### Build Environment
-
-+ [Offline development tools (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/)
-
-### micro:bit runtime
-
-+ [Introduction (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/)
-
-### Arm Mbed OS
-
-+ [BBC micro:bit (os.mbed.com)](https://os.mbed.com/platforms/Microbit/)
-
-### BBC micro:bit
-
-+ [Micro:bit Educational Foundation (microbit.org)](https://microbit.org)
