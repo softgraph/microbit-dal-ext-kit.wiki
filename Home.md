@@ -1,3 +1,3 @@
 # microbit-dal-ext-kit
 
-+ [README](../README-(ja))
++ [README](README-(ja))
