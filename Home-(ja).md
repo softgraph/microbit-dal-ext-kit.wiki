@@ -1,3 +1,8 @@
+
++ [Home](Home) | [Home (ja)](Home-(ja))
+
+***
+
 # microbit-dal-ext-kit
 
 The set of components and utilities for C++ applications using `microbit-dal` (also known as micro:bit runtime)
