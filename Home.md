@@ -1,2 +1,2 @@
 
-## See the wiki page of [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/wiki).
+## The wiki page for microbit-dal-ext-kit and microbit-dal-ext-kit-example is [here](../../microbit-dal-ext-kit-example/wiki).
